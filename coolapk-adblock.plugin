@@ -1,0 +1,11 @@
+#!name=酷安广告清理
+#!desc=移除酷安帖子详情页「酷安专属优惠」等广告位 by Muse
+#!author=Muse
+#!date=2026-12-30
+
+[Script]
+http-response ^https:\/\/api\.coolapk\.com\/v6\/feed\/detail script-path=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.js, requires-body=true, timeout=10, tag=酷安详情广告清理
+http-response ^https:\/\/api\.coolapk\.com\/v6\/feed\/replyList script-path=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.js, requires-body=true, timeout=10, tag=酷安回复广告清理
+
+[MITM]
+hostname = api.coolapk.com
