@@ -1,6 +1,6 @@
 # loon-scripts
 
-自用 Loon 插件脚本，由 Muse 编写维护。
+自用 Loon 插件脚本，由 BecOrs 编写维护。
 
 ## 酷安广告清理
 
