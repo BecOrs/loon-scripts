@@ -1,11 +1,12 @@
 #!name = 酷安广告清理
 #!desc = 移除酷安帖子详情页「酷安专属优惠」推广卡与回复列表广告楼层，支持开关分别控制
 #!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id1422581869
 #!homepage = https://github.com/BecOrs/loon-scripts
 #!tag = 去广告
-#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/be/c2/42bec282-2102-e06d-bce5-387b18915a0c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/be/c2/42bec282-2102-e06d-bce5-387b18915a0c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.png
 #!loon_version = 3.5.4(1028)
-#!date = 2026-12-31 07:37:47
+#!date = 2026-12-31 07:54:02
 
 [Argument]
 detail_ad = switch, true, tag = 详情-推广卡, desc = 移除帖子详情页「酷安专属优惠」等推广卡与带货卡
