@@ -2,6 +2,7 @@
 #!desc=移除酷安帖子详情页「酷安专属优惠」等广告位 by Muse
 #!author=Muse
 #!date=2026-12-30
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/be/c2/42bec282-2102-e06d-bce5-387b18915a0c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
 
 [Script]
 http-response ^https:\/\/api\.coolapk\.com\/v6\/feed\/detail script-path=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.js, requires-body=true, timeout=10, tag=酷安详情广告清理
