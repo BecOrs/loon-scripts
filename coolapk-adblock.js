@@ -8,10 +8,10 @@ let body = $response.body;
 try {
   let obj = JSON.parse(body);
   let changed = false;
-  const hasId = (it) => it && typeof it === "object" && it.id !== undefined && it.id !== null && it.id !== false;
+  const isSponsor = (it) => it && typeof it === "object" && /sponsor/i.test(String(it.entityTemplate || it.entityType || ""));
   const dropNoId = (rows) => {
     if (!Array.isArray(rows)) return rows;
-    const kept = rows.filter(hasId);
+    const kept = rows.filter((it) => !isSponsor(it));
     if (kept.length !== rows.length) changed = true;
     return kept;
   };
