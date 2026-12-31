@@ -1,0 +1,16 @@
+#!name = 三国杀社区签到
+#!desc = 每日 8:10 自动签到，自带登录态抓取，首次打开三国杀小程序即可
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id407413403
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 签到
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/66/e7/3866e7ca-9cff-7ae1-e7a2-8b6dca53d8f1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2026-12-31 16:57:00
+
+[Script]
+cron "10 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.js") with tag="Sanguosha-Sign", timeout=60
+request if ${url} ~= /^https?:\/\/(api-xh|wxforum)\.sanguosha\.cn\//i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.js") with tag="Sanguosha-Sign-Capture", timeout=15
+
+[Mitm]
+hostname = %APPEND% api-xh.sanguosha.cn, wxforum.sanguosha.cn

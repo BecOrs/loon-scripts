@@ -31,6 +31,13 @@
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/pdd-sign.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/pdd-sign.plugin`
 
+### 5. 三国杀社区签到
+
+每日 8:10 自动签到，自带登录态抓取，首次打开三国杀小程序即可，凭证存在本地，不上传。
+
+- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin)
+- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin`
+
 ## 使用方法
 
 1. 安装并信任 Loon 的 MITM 证书，开启 HTTPS 解密。
