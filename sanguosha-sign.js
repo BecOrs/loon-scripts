@@ -24,7 +24,7 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
   var token = String(auth).replace(/^Bearer\s+/i, "");
   if (token) {
     var old = $persistentStore.read(KEY);
-    var isNew = !old || JSON.parse(old).token !== token;
+    var isNew = !old;
     $persistentStore.write(JSON.stringify({ token: token, appCode: "2", ts: Date.now() }), KEY);
     if (isNew) $notification.post("三国杀社区签到", "登录态已保存", "每天 8:10 自动签到");
   }
