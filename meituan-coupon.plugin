@@ -1,0 +1,16 @@
+#!name = 美团领券
+#!desc = 每日 8:05 自动领券，自带凭证抓取，首次打开美团进入领券页领一次即可
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id423084029
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 领券
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/b2/01/e7b2016e-198d-84d7-22f4-b48c1e20a586/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2026-12-31 15:56:00
+
+[Script]
+cron "5 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-coupon.js") with tag="Meituan-Coupon", timeout=30
+request if ${url} ~= /^https:\/\/market\.waimai\.meituan\.com\/rights\/memberLevelRights\/drawCoupon/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-coupon.js") with tag="Meituan-Coupon-Capture", requires_body=true, timeout=15
+
+[Mitm]
+hostname = %APPEND% market.waimai.meituan.com

@@ -17,6 +17,13 @@
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin`
 
+### 3. 美团领券
+
+每日 8:05 自动领券，自带凭证抓取，首次打开美团进入领券页领一次即可，凭证存在本地，不上传。
+
+- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-coupon.plugin)
+- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-coupon.plugin`
+
 ## 使用方法
 
 1. 安装并信任 Loon 的 MITM 证书，开启 HTTPS 解密。
