@@ -2,8 +2,21 @@
 // 作者：BecOrs
 var KEY = "sgx_xianhua_token_v1";
 function headers(acc) { return { "App-Code": String(acc.appCode || "2"), "Authorization": "Bearer " + acc.token, "Content-Type": "application/json" }; }
-function post(path, acc, body, cb) {
-  $httpClient.post({ url: "https://api-xh.sanguosha.cn" + path, headers: headers(acc), body: JSON.stringify(body || { gameId: 2 }), timeout: 15000, node: "DIRECT" }, function (e, r, d) { cb(e, d); });
+function call(method, path, acc, body, cb) {
+  var opt = { url: "https://api-xh.sanguosha.cn" + path, headers: headers(acc), timeout: 15000, node: "DIRECT" };
+  if (body) opt.body = JSON.stringify(body);
+  $httpClient[method](opt, function (e, r, d) { var o = null; try { o = JSON.parse(d); } catch (x) {} cb(e, o, d); });
+}
+function summarize(o) {
+  if (!o || !o.data) return "无数据";
+  var d = o.data, parts = [];
+  if (d.continuousDays != null) parts.push("连签 " + d.continuousDays + " 天");
+  if (d.totalDays != null) parts.push("累计 " + d.totalDays + " 天");
+  if (d.todaySigned != null) parts.push(d.todaySigned ? "今日已签" : "今日未签");
+  if (d.signed != null) parts.push(d.signed ? "已签" : "未签");
+  if (d.points != null) parts.push("积分 " + d.points);
+  if (d.rewards) parts.push("奖励 " + JSON.stringify(d.rewards).slice(0, 80));
+  return parts.length ? parts.join("｜") : JSON.stringify(d).slice(0, 120);
 }
 if (typeof $request !== "undefined" && $request && $request.headers) {
   var auth = "";
@@ -21,11 +34,18 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
   if (!raw) { $notification.post("三国杀社区签到", "还没登录态", "打开一次三国杀小程序即可"); $done(); }
   else {
     var acc = JSON.parse(raw);
-    post("/user/sign/checkin", acc, { gameId: 2 }, function (e, d) {
-      var msg = e ? String(e) : String(d || "").slice(0, 120);
-      console.log("[三国杀社区签到] " + msg);
-      $notification.post("三国杀社区签到", e ? "失败" : "完成", msg);
-      $done();
+    call("get", "/user/sign/home?gameId=2", acc, null, function (e1, before) {
+      var b = summarize(before);
+      call("post", "/user/sign/checkin", acc, { gameId: 2 }, function (e2, res, raw2) {
+        call("get", "/user/sign/home?gameId=2", acc, null, function (e3, after) {
+          var a = summarize(after);
+          var ok = res && res.success;
+          var detail = "签到前：" + b + "\n签到后：" + a + (res && res.message ? "\n结果：" + res.message : "");
+          console.log("[三国杀社区签到]\n" + detail);
+          $notification.post("三国杀社区签到", ok ? "签到成功" : "签到完成", detail);
+          $done();
+        });
+      });
     });
   }
 }
