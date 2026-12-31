@@ -1,0 +1,19 @@
+#!name = 微信公众号去广告
+#!desc = 移除公众号文章内推广位、互选商品卡、相关阅读和搜索词推荐
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id414478124
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 去广告
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2026-12-31 21:48:00
+
+[Rule]
+AND,((DOMAIN,mp.weixin.qq.com),(PROTOCOL,QUIC)),REJECT
+
+[Rewrite]
+^https:\/\/mp\.weixin\.qq\.com\/mp\/(cps_product_info|getappmsgad|jsmonitor|masonryfeed|relatedarticle)\? reject-dict
+^https:\/\/mp\.weixin\.qq\.com\/mp\/relatedsearchword reject-dict
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com
