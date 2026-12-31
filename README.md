@@ -7,7 +7,7 @@
 | 插件 | 说明 | 安装 |
 | --- | --- | --- |
 | 酷安广告清理 | 移除帖子详情页「酷安专属优惠」推广卡与回复列表广告楼层 | [远程插件](https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin) |
-| 中国联通签到 | 每日 8:10 自动签到，修复 daySign 空参数被拒 | [远程插件](https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign-fixed.plugin) |
+| 中国联通签到 | 每日 8:10 自动签到，自带凭证抓取，首次打开联通 App 进入签到页即可 | [远程插件](https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign-fixed.plugin) |
 
 ## 使用方法
 
