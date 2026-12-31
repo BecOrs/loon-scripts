@@ -23,8 +23,9 @@ if (typeof $request !== "undefined" && $request.url) {
           const j = JSON.parse(data);
           msg = j.msg || j.message || (j.code === 0 || j.success ? "领券成功" : JSON.stringify(j).slice(0, 80));
         } catch (e) {}
-        console.log("[美团领券] " + msg);
-        $notification.post("美团领券", msg, "");
+        var detail = "领券前：待领取\n领券后：" + msg;
+        console.log("[美团领券]\n" + detail);
+        $notification.post("美团领券", msg, detail);
       }
       $done();
     });
