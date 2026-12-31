@@ -1,17 +1,16 @@
 # BecOrs 的 Loon 插件
 
-自用 Loon 插件，由 BecOrs 编写维护。远程插件添加后自动更新，脚本无需手动维护。
 
 ## 插件列表
 
-### 酷安广告清理
+### 1. 酷安广告清理
 
 移除帖子详情页「酷安专属优惠」推广卡与回复列表广告楼层，只处理推广卡，正常楼层不删。
 
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin`
 
-### 中国联通签到
+### 2. 中国联通签到
 
 每日 8:10 自动签到，自带凭证抓取，首次打开联通 App 进入签到页即可存凭证，凭证存在本地，不上传。
 
