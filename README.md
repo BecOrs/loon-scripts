@@ -38,13 +38,6 @@
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin`
 
-### 6. 微信公众号去广告
-
-移除公众号文章内推广位、互选商品卡、相关阅读和搜索词推荐。
-
-- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/wechat-mp-adblock.plugin)
-- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/wechat-mp-adblock.plugin`
-
 ## 使用方法
 
 1. 安装并信任 Loon 的 MITM 证书，开启 HTTPS 解密。
