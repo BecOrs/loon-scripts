@@ -1,0 +1,15 @@
+#!name = 微信朋友圈去广告
+#!desc = 拦截朋友圈广告素材域，纯规则零脚本
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id414478124
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 去广告
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2026-12-31 18:43:00
+
+[Rule]
+DOMAIN,wxa.wxs.qq.com,REJECT
+DOMAIN,wximg.wxs.qq.com,REJECT
+DOMAIN,wxsmw.wxs.qq.com,REJECT
+DOMAIN,wxsnsdy.wxs.qq.com,REJECT
