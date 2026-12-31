@@ -1,0 +1,8 @@
+#!name = 中国联通签到修复版
+#!desc = 修复 daySign 空参数被拒，替代原插件定时签到
+#!author = BecOrs
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!date = 2026-12-31 08:56:00
+
+[Script]
+cron "10 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign-fixed.js") with tag="Unicom-Sign-Task-Fixed", timeout=120
