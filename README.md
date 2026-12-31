@@ -4,10 +4,19 @@
 
 ## 插件列表
 
-| 插件 | 说明 | 一键安装 | 复制链接 |
-| --- | --- | --- | --- |
-| 酷安广告清理 | 移除帖子详情页「酷安专属优惠」推广卡与回复列表广告楼层 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin) | `https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin` |
-| 中国联通签到 | 每日 8:10 自动签到，自带凭证抓取，首次打开联通 App 进入签到页即可 | [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin) | `https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin` |
+### 酷安广告清理
+
+移除帖子详情页「酷安专属优惠」推广卡与回复列表广告楼层
+
+- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin)
+- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/coolapk-adblock.plugin`
+
+### 中国联通签到
+
+每日 8:10 自动签到，自带凭证抓取，首次打开联通 App 进入签到页即可
+
+- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin)
+- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign.plugin`
 
 ## 使用方法
 
