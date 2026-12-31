@@ -1,0 +1,16 @@
+#!name = 拼多多打卡
+#!desc = 每日 8:20 自动打卡，自带凭证抓取，首次手动打卡一次即可
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id1044283059
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 签到
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/d3/aa/00d3aa9c-1fea-f0e3-ed78-35281d186f82/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2026-12-31 16:00:00
+
+[Script]
+cron "20 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/pdd-sign.js") with tag="PddSign", timeout=30
+request if ${url} ~= /^https:\/\/api\.pinduoduo\.com\/api\/brand-burberry\/bybt_point\/manual_sign/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/pdd-sign.js") with tag="PddSign-Capture", requires_body=true, timeout=15
+
+[Mitm]
+hostname = %APPEND% api.pinduoduo.com
