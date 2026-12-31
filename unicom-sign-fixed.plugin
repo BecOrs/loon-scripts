@@ -6,7 +6,11 @@
 #!tag = 签到
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.png
 #!loon_version = 3.5.4(1028)
-#!date = 2026-12-31 09:00:30
+#!date = 2026-12-31 10:26:00
 
 [Script]
 cron "10 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign-fixed.js") with tag="Unicom-Sign-Task-Fixed", timeout=120
+request if ${url} ~= /^https:\/\/(loginxx\.10010\.com\/mobileService\/onLine\.htm|act\.10010\.com\/SigninApp\/convert\/getTelephone|activity\.10010\.com\/sixPalaceGridTurntableLottery\/signin\/(getIntegral|getContinuous))(\?|$)/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-sign-fixed.js") with tag="Unicom-Sign-Capture", requires_body=true, timeout=15
+
+[Mitm]
+hostname = %APPEND% loginxx.10010.com, act.10010.com, activity.10010.com
