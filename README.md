@@ -38,13 +38,6 @@
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin`
 
-### 6. 微信朋友圈去广告
-
-拦截朋友圈广告素材域，纯规则零脚本。
-
-- [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/wechat-moments-adblock.plugin)
-- 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/wechat-moments-adblock.plugin`
-
 ## 使用方法
 
 1. 安装并信任 Loon 的 MITM 证书，开启 HTTPS 解密。

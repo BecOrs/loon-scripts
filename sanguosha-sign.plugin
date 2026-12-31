@@ -6,10 +6,13 @@
 #!tag = 签到
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/66/e7/3866e7ca-9cff-7ae1-e7a2-8b6dca53d8f1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.png
 #!loon_version = 3.5.4(1028)
-#!date = 2026-12-31 16:57:00
+#!date = 2026-12-31 18:52:00
+
+[Argument]
+cron_time = input, "10 8 * * *", tag=运行时间, desc=定时运行时间，格式为分 时 * * *，例如 10 8 * * * 表示每天 8:10
 
 [Script]
-cron "10 8 * * *" then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.js") with tag="Sanguosha-Sign", timeout=60
+cron ${cron_time} then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.js") with tag="Sanguosha-Sign", timeout=60
 request if ${url} ~= /^https?:\/\/(api-xh|wxforum)\.sanguosha\.cn\//i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.js") with tag="Sanguosha-Sign-Capture", timeout=15
 
 [Mitm]
