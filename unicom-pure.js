@@ -4,7 +4,7 @@
   var url = ($request && $request.url) || "";
   var body = $response && $response.body;
   if (!body) { $done({}); return; }
-  if (/(homejingxuan12|myinfo12)\/index\.html/i.test(url) && body.indexOf("<html") !== -1) {
+  if (/(homejingxuan12)\/index\.html/i.test(url) && body.indexOf("<html") !== -1) {
     var hide = ["附近", "闪送", "套餐升级", "新装宽带", "领副卡", "我的设备", "我的钱包", "借钱", "爆款套餐", "特惠套餐", "宽带办理", "宽带升级", "腾讯王卡", "领热门会员", "享数码好物", "手机特惠", "至高享千元", "抽好礼", "1元1GB", "购机享优惠", "限时领取", "新办副卡", "您的套餐可变更", "您的流量可升级", "领会员", "幸运号", "专属优惠", "办理副卡", "领一年会员"];
     var inject = "<script>(function(){var H=" + JSON.stringify(hide) + ";function sweep(){document.querySelectorAll('div,section,li,a').forEach(function(el){var tx=(el.innerText||'').trim();if(!tx||tx.length>40)return;for(var i=0;i<H.length;i++){if(tx.indexOf(H[i])!==-1){var card=el;for(var j=0;j<2&&card.parentElement;j++){if(card.parentElement.innerText&&card.parentElement.innerText.length<100)card=card.parentElement;else break;}card.style.display='none';break;}}});}sweep();new MutationObserver(sweep).observe(document.documentElement,{childList:true,subtree:true});setInterval(sweep,800);})();<\/script>";
     $done({ body: body.replace(/<\/body>/i, inject + "</body>") });
