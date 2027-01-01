@@ -38,9 +38,9 @@
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/sanguosha-sign.plugin`
 
-### 6. 美团外卖去广告
+### 6. 美团外卖去横幅
 
-去掉首页运营横幅和神抢手，保留极速送达，配合杏九美团外卖去广告使用。装好后强退美团外卖再进首页。
+去掉首页运营横幅和神抢手，保留极速送达，配合杏九美团外卖去横幅使用。装好后强退美团外卖再进首页。
 
 - [一键安装](https://www.nsloon.com/openloon/import?plugin=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-banner.plugin)
 - 复制链接：`https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-banner.plugin`
