@@ -1,0 +1,23 @@
+#!name = 中国联通净化
+#!desc = 固定隐藏首页与我的页推广、弹窗和广告卡片，无开关
+#!author = BecOrs
+#!openUrl = https://apps.apple.com/app/id416457422
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 去广告
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.png
+#!loon_version = 3.5.4(1028)
+#!date = 2027-01-01 18:54:00
+
+[Rule]
+DOMAIN,smartad.10010.com,REJECT
+DOMAIN,playback.newbuy.chinaunicom.cn,REJECT
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/img\.client\.10010\.com\/homepopup\/index\.html/i then reject(404)
+
+[Script]
+response if ${url} ~= /^https:\/\/img\.client\.10010\.com\/(homejingxuan12|myinfo12)\/index\.html(.*)/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-pure.js") with tag="Unicom-Pure-Html", requires_body=true, timeout=15
+response if ${url} ~= /^https:\/\/m\.client\.10010\.com\/(mobileService\/customer\/(accountListData|getclientconfig)\.htm|mobileService\/activity\/homePopUpActivityNew\.htm|clientIndex\/api\/v1\/index\/(queryIndexCfig|queryIndexExclusiveOffers|queryOMO|queryIndexWaterfall)|clientIndex\/homefusion\/fuInter|clientIndex\/v1\/api\/(navHome|query517Active|serviceReminder)|mobileserviceNine\/api\/v1\/(index\/queryCfig|homeService\/getServiceHomeMarketingBits)|mobileserviceimportant\/customer\/querySmartServicekhd\.htm|clientMyPage\/v1\/api\/(getMyUnicomDate|newUserInfo|precisionKeyAndActivity|myPoints|aggregateFloorConfig|getDeviceInfo|myColorfulRingtone|myRecommend|copywritingAdvertisement|myWallet))(.*)/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/unicom-pure.js") with tag="Unicom-Pure", requires_body=true, timeout=15
+
+[Mitm]
+hostname = %APPEND% m.client.10010.com, img.client.10010.com
