@@ -4,9 +4,9 @@
 #!openUrl = https://apps.apple.com/app/id737310995
 #!homepage = https://github.com/BecOrs/loon-scripts
 #!tag = 去广告
-#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/8b/1f/6d8b1f00-0000-0000-0000-000000000000/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.png
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/a8/8d/11a88d07-1a40-29ee-9caa-d72e40feed8a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
 #!loon_version = 3.5.4(1028)
-#!date = 2027-01-01 19:47:00
+#!date = 2027-01-01 19:49:00
 
 [Script]
 response if ${url} ~= /^https?:\/\/wmapi\.meituan\.com\/api\/v6\/home\/feeds\/rcmdboard(.*)/i then script("https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-banner.js?v=10") with tag="Meituan-Banner", requires_body=true, timeout=15
