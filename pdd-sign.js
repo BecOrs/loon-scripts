@@ -11,7 +11,7 @@ if (typeof $request!=="undefined" && $request && $request.url) {
   if(!raw){ $notification.post("拼多多签到","还没存请求","先手动打卡一次"); $done(); }
   else { var r=JSON.parse(raw);
     $httpClient.post({url:r.url,headers:r.headers,body:r.body,timeout:15000,node:"DIRECT"},function(e,resp,data){
-      var msg=e?String(e):String(data||"").slice(0,160); var detail="打卡前：待打卡\n打卡后："+msg; console.log("[拼多多签到]\n"+detail); $notification.post("拼多多签到", e?"失败":"完成", detail);
+      var msg=e?String(e):String(data||"").slice(0,160); var detail="领取到：见下方变化\n打卡前：待打卡\n打卡后："+msg; console.log("[拼多多签到]\n"+detail); $notification.post("拼多多签到", e?"失败":"完成", detail);
       $done();
     });
   }
