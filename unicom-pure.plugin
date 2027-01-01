@@ -6,7 +6,7 @@
 #!tag = 去广告
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/31/a9/9831a9c9-10b2-d431-1b4f-4c7fc4044f1f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.png
 #!loon_version = 3.5.4(1028)
-#!date = 2027-01-01 18:57:00
+#!date = 2027-01-01 19:00:00
 
 [Rule]
 DOMAIN,smartad.10010.com,REJECT

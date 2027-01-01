@@ -71,7 +71,7 @@
     if (isObj(data)) {
       if (/queryCfig/i.test(url)) {
         json.cacheTime = "0";
-        data.kaiPingShowFlag = "0"; data.blackBarOpenFlag = false; data.badgeText = "";
+        data.pageListItem=null; data.signUrl=""; data.signImg=""; data.signedImg=""; data.materialId=""; data.kaiPingShowFlag = "0"; data.blackBarOpenFlag = false; data.badgeText = "";
         data.indexHeadTabOpenFlag = false;
         if (isObj(data.indexHeadTab)) {
           data.indexHeadTab.img = "";
