@@ -1,0 +1,13 @@
+#!name = 美团外卖横幅覆盖
+#!desc = 去掉首页运营横幅，配合杏九美团外卖去广告使用。装好后强退美团外卖再进首页。
+#!author = BecOrs
+#!homepage = https://github.com/BecOrs/loon-scripts
+#!tag = 去广告
+#!loon_version = 3.5.4(1028)
+#!date = 2027-01-01 15:48:00
+
+[Script]
+http-response ^https:\/\/wmapi\.meituan\.com\/ script-path=https://raw.githubusercontent.com/BecOrs/loon-scripts/main/meituan-banner.js, requires-body=true, tag=Meituan-Banner
+
+[MITM]
+hostname = %APPEND% wmapi.meituan.com
