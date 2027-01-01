@@ -1,1 +1,1 @@
-(function(){try{var j=JSON.parse($response.body);if(j.data&&Array.isArray(j.data.module_list)){j.data.module_list.forEach(function(m){if(/promotion_card|shooter|fast_bar/.test(m.module_id||"")){m.has_data=false;m.string_data="{}"}})}$done({body:JSON.stringify(j)})}catch(e){$done({})}})();
+(function(){try{var j=JSON.parse($response.body);if(j.data&&Array.isArray(j.data.module_list)){j.data.module_list.forEach(function(m){if(/promotion_card|shooter/.test(m.module_id||"")){m.has_data=false;m.string_data="{}"}})}$done({body:JSON.stringify(j)})}catch(e){$done({})}})();
