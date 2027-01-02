@@ -40,7 +40,7 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
         call("get", "/user/sign/home?gameId=2", acc, null, function (e3, after) {
           var a = summarize(after);
           var ok = res && res.success;
-          var detail = "领取到：见下方变化\n签到前：" + b + "\n签到后：" + a + (res && res.message ? "\n结果：" + res.message : "");
+          var detail = "领取到：签到奖励（接口未返回明细）\n签到前：" + b + "\n签到后：" + a + (res && res.message ? "\n结果：" + res.message : "");
           console.log("[三国杀社区签到]\n" + detail);
           $notification.post("三国杀社区签到", ok ? "签到成功" : "签到完成", detail);
           $done();
