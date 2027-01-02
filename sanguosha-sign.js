@@ -40,7 +40,7 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
         call("get", "/user/sign/home?gameId=2", acc, null, function (e3, after) {
           var a = summarize(after);
           var ok = res && res.success;
-          var detail = "领取到：签到奖励（接口未返回明细）\n签到前：" + b + "\n签到后：" + a + (res && res.message ? "\n结果：" + res.message : "");
+          call("post","/task/sgxh-task/updateTaskProgress",acc,{operateType:2,gameId:2},function(){call("post","/task/sgxh-task/updateTaskProgress",acc,{operateType:1,gameId:2},function(){call("get","/task/sgxh-task/taskList",acc,null,function(e4,tasks){var claim=[];try{(tasks.data||[]).forEach(function(t){if(Number(t.progressStatus)===1&&t.taskProgressId)claim.push(t.taskDesc)})}catch(x){} var detail="领取到："+(claim.join("、")||"签到奖励")+"\n签到前："+b+"\n签到后："+a; console.log("[三国杀社区签到]\n"+detail); $notification.post("三国杀社区签到","完成",detail); $done();})})}); return;
           console.log("[三国杀社区签到]\n" + detail);
           $notification.post("三国杀社区签到", ok ? "签到成功" : "签到完成", detail);
           $done();
@@ -49,4 +49,3 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
     });
   }
 }
-// 任务上报：分享/浏览/点赞/领取
