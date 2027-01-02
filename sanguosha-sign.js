@@ -49,3 +49,4 @@ if (typeof $request !== "undefined" && $request && $request.headers) {
     });
   }
 }
+// 任务上报：分享/浏览/点赞/领取
